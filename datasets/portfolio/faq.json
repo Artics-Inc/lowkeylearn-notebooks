@@ -1,0 +1,62 @@
+[
+  {
+    "id": "refund-time",
+    "question": "How long does a refund take to reach my card?",
+    "answer": "Refunds reach your card within 5 business days of us receiving the bike."
+  },
+  {
+    "id": "return-window",
+    "question": "How many days do I have to return a bike?",
+    "answer": "You can return any bike within 30 days of delivery."
+  },
+  {
+    "id": "ship-canada",
+    "question": "Do you ship to Canada?",
+    "answer": "Yes, we ship to the US and Canada."
+  },
+  {
+    "id": "free-shipping",
+    "question": "Is shipping free?",
+    "answer": "Shipping is free on orders over 500 dollars."
+  },
+  {
+    "id": "frame-warranty",
+    "question": "Is the frame covered by a warranty?",
+    "answer": "Every frame has a lifetime warranty."
+  },
+  {
+    "id": "parts-warranty",
+    "question": "How long are parts and components covered?",
+    "answer": "Parts are covered for 2 years against defects."
+  },
+  {
+    "id": "assembly-time",
+    "question": "How long does assembly take?",
+    "answer": "About 10 minutes with the included tool."
+  },
+  {
+    "id": "size-guide",
+    "question": "Which frame size should I choose for my height?",
+    "answer": "Use the size chart: under 165 cm small, 165 to 180 cm medium, over 180 cm large."
+  },
+  {
+    "id": "track-order",
+    "question": "How do I track my order?",
+    "answer": "Use the tracking link in your shipping email."
+  },
+  {
+    "id": "change-address",
+    "question": "Can I change my delivery address after ordering?",
+    "answer": "Yes, within 24 hours of ordering, from your account page."
+  },
+  {
+    "id": "payment-methods",
+    "question": "Which payment methods do you accept?",
+    "answer": "Cards, PayPal and bank transfer."
+  },
+  {
+    "id": "test-ride",
+    "question": "Can I book a test ride in a store?",
+    "answer": "Yes, book a free test ride at any of our stores online."
+  }
+]

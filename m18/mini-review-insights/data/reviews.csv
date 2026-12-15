@@ -1,0 +1,601 @@
+review_id,date,product,rating,verified,text
+1,2025-07-07,usb-c cable,4,False,love it. worth every penny
+2,2025-05-04,wireless earbuds,4,True,worth every penny
+3,2025-10-23,wireless earbuds,5,False,fast shipping and solid build
+4,2025-10-04,smart lamp,3,True,does the job. fast shipping and solid build
+5,2025-10-08,phone case,5,True,works great
+6,2025-06-10,laptop stand,5,True,exactly as described
+7,2025-09-26,phone case,4,True,works great. not as pictured
+8,2025-03-26,smart lamp,2,True,broke after a week. does the job
+9,2025-06-10,wireless earbuds,5,True,fast shipping and solid build
+10,2025-05-19,laptop stand,4,False,love it
+11,2025-12-09,webcam,3,True,mid tbh. it's fine
+12,2025-04-22,smart lamp,5,False,love it
+13,2025-10-09,laptop stand,5,True,works great
+14,2025-07-03,smart lamp,3,False,okay for the price
+15,2025-05-15,wireless earbuds,4,True,works great. exactly as described
+16,2025-03-06,smart lamp,5,True,fast shipping and solid build
+17,2025-07-21,webcam,3,False,mid tbh
+18,2025-02-26,wireless earbuds,3,False,does the job
+19,2025-11-11,phone case,1,True,returned it. broke after a week
+20,2025-03-01,smart lamp,3,True,okay for the price
+21,2025-05-16,laptop stand,4,True,exactly as described
+22,2025-12-20,phone case,,True,fast shipping and solid build
+23,2025-03-27,webcam,5,True,super comfy
+24,2025-11-10,smart lamp,3,True,okay for the price
+25,2025-07-02,phone case,4,True,works great. mid tbh
+26,2025-08-17,laptop stand,3,True,okay for the price. audio keeps cutting out
+27,2025-09-05,usb-c cable,4,True,worth every penny. broke after a week
+28,2025-11-26,laptop stand,5,True,exactly as described
+29,2025-11-22,webcam,3,True,does the job
+30,2025-02-13,laptop stand,3,False,mid tbh
+31,2025-11-02,phone case,3,True,does the job
+32,2025-09-27,smart lamp,3,True,does the job. worth every penny
+33,2025-10-28,phone case,4,True,super comfy. stopped charging
+34,2025-12-06,wireless earbuds,3,True,okay for the price
+35,2025-04-04,smart lamp,4,False,fast shipping and solid build. okay for the price
+36,2025-03-03,phone case,4,True,worth every penny
+37,2025-05-22,  SMART LAMP ,2,True,returned it. broke after a week
+38,2025-11-10,wireless earbuds,4,False,love it
+39,2025-05-07,usb-c cable,2,True,not as pictured
+40,2025-04-14,usb-c cable,4,False,fast shipping and solid build
+41,2025-03-04,laptop stand,4,True,worth every penny. not as pictured
+42,2025-08-28,webcam,5,True,super comfy. fast shipping and solid build
+43,2025-09-21,laptop stand,5,True,works great. does the job
+44,2025-06-23,wireless earbuds,5,False,exactly as described
+45,2025-02-23,usb-c cable,2,True,broke after a week. stopped charging
+46,2025-08-05,phone case,3,True,okay for the price
+47,2025-06-17,laptop stand,5,True,fast shipping and solid build
+48,2025-11-21,laptop stand,5,True,love it. love it
+49,2025-05-18,phone case,5,True,worth every penny. does the job
+50,2025-04-14,wireless earbuds,5,True,works great. exactly as described
+51,2025-05-09,  PHONE CASE ,,True,does the job. love it
+52,2025-08-17,phone case,5,True,fast shipping and solid build
+53,2025-04-21,laptop stand,2,True,returned it
+54,2025-06-27,webcam,3,False,does the job
+55,2025-09-17,webcam,3,False,does the job. it's fine
+56,2025-03-22,usb-c cable,,True,broke after a week
+57,2025-04-22,usb-c cable,,True,works great. not as pictured
+58,2025-04-13,laptop stand,4,False,super comfy
+59,2025-11-19,wireless earbuds,5,True,worth every penny. not as pictured
+60,2025-11-02,phone case,5,True,exactly as described
+61,2025-12-25,phone case,3,True,does the job. does the job
+62,2025-01-09,smart lamp,5,True,fast shipping and solid build
+63,2025-11-23,webcam,5,True,love it. fast shipping and solid build
+64,2025-11-17,smart lamp,3,True,it's fine
+65,2025-02-17,laptop stand,5,True,fast shipping and solid build
+66,2025-05-01,usb-c cable,1,True,broke after a week
+67,2025-05-28,laptop stand,3,True,mid tbh
+68,2025-11-30,wireless earbuds,4,True,fast shipping and solid build. flimsy
+69,2025-12-12,wireless earbuds,3,True,it's fine
+70,2025-10-09,laptop stand,5,True,worth every penny
+71,2025-08-19,wireless earbuds,4,True,fast shipping and solid build
+72,2025-03-14,phone case,4,True,love it
+73,2025-04-29,smart lamp,4,True,love it
+74,2025-12-15,phone case,2,False,broke after a week
+75,2025-07-23,usb-c cable,3,True,okay for the price. returned it
+76,2025-07-21,webcam,4,False,super comfy. super comfy
+77,2025-11-22,laptop stand,4,True,super comfy. not as pictured
+78,2025-08-08,smart lamp,2,True,flimsy. audio keeps cutting out
+79,2025-07-30,smart lamp,2,True,broke after a week
+80,2025-03-29,usb-c cable,3,True,mid tbh. fast shipping and solid build
+81,2025-06-04,webcam,3,False,mid tbh
+82,2025-10-09,webcam,2,True,stopped charging. mid tbh
+83,2025-10-12,laptop stand,3,True,does the job. returned it
+84,2025-07-31,smart lamp,5,False,works great
+85,2025-07-04,usb-c cable,3,True,okay for the price
+86,2025-07-16,phone case,4,True,love it. stopped charging
+87,2025-09-08,  WIRELESS EARBUDS ,5,True,worth every penny
+88,2025-05-08,smart lamp,5,False,worth every penny
+89,2025-08-23,webcam,5,False,exactly as described
+90,2025-01-20,phone case,5,False,works great
+91,2025-09-26,usb-c cable,2,True,broke after a week. not as pictured
+92,2025-08-24,smart lamp,4,True,love it. not as pictured
+93,2025-12-27,phone case,3,False,does the job. does the job
+94,2025-05-12,webcam,4,True,exactly as described
+95,2025-07-22,laptop stand,5,True,worth every penny
+96,2025-06-09,smart lamp,4,True,love it. broke after a week
+97,2025-04-25,usb-c cable,3,False,mid tbh
+98,2025-01-28,smart lamp,3,False,does the job
+99,2025-06-10,wireless earbuds,4,True,worth every penny
+100,2025-01-17,usb-c cable,3,True,does the job. okay for the price
+101,2025-08-04,usb-c cable,3,True,it's fine. audio keeps cutting out
+102,2025-06-08,phone case,4,False,worth every penny
+103,2025-08-31,  LAPTOP STAND ,5,True,worth every penny. audio keeps cutting out
+104,2025-08-26,laptop stand,5,True,love it
+105,2025-05-15,webcam,5,True,super comfy. works great
+106,2025-11-01,usb-c cable,4,True,love it
+107,2025-07-17,wireless earbuds,4,True,exactly as described
+108,2025-12-21,phone case,3,True,mid tbh. not as pictured
+109,2025-07-20,usb-c cable,1,False,returned it. broke after a week
+110,2025-06-16,wireless earbuds,5,False,worth every penny
+111,2025-12-30,wireless earbuds,4,False,love it
+112,2025-05-01,laptop stand,5,True,fast shipping and solid build
+113,2025-07-10,wireless earbuds,4,True,super comfy
+114,2025-10-24,phone case,3,True,does the job. not as pictured
+115,2025-01-19,phone case,3,True,it's fine
+116,2025-04-30,laptop stand,4,True,super comfy. not as pictured
+117,2025-08-18,smart lamp,4,True,fast shipping and solid build
+118,2025-12-30,wireless earbuds,5,True,love it
+119,2025-11-30,phone case,5,True,love it
+120,2025-11-14,laptop stand,5,True,exactly as described
+121,2025-03-21,smart lamp,3,False,mid tbh
+122,2025-05-26,webcam,4,False,super comfy
+123,2025-11-26,webcam,2,False,not as pictured. audio keeps cutting out
+124,2025-08-05,wireless earbuds,4,True,worth every penny
+125,2025-11-25,usb-c cable,3,True,it's fine. fast shipping and solid build
+126,2025-03-24,usb-c cable,3,False,does the job. not as pictured
+127,2025-01-23,laptop stand,4,False,works great
+128,2025-11-24,webcam,1,True,not as pictured. exactly as described
+129,2025-07-16,phone case,4,True,works great. exactly as described
+130,2025-12-11,  PHONE CASE ,3,False,it's fine
+131,2025-06-07,smart lamp,2,True,flimsy
+132,2025-01-12,  LAPTOP STAND ,5,True,fast shipping and solid build
+133,2025-08-31,laptop stand,5,True,worth every penny
+134,2025-09-16,usb-c cable,1,True,broke after a week
+135,2025-01-28,wireless earbuds,5,True,exactly as described
+136,2025-11-11,phone case,3,False,it's fine
+137,2025-04-24,laptop stand,4,True,works great
+138,2025-05-21,phone case,5,True,super comfy
+139,2025-01-19,laptop stand,5,True,fast shipping and solid build. audio keeps cutting out
+140,2025-07-12,usb-c cable,4,False,exactly as described
+141,2025-10-24,smart lamp,5,True,worth every penny
+142,2025-07-10,smart lamp,5,True,exactly as described
+143,2025-06-01,usb-c cable,3,True,does the job. works great
+144,2025-01-01,smart lamp,4,True,exactly as described
+145,2025-11-10,webcam,,False,broke after a week. stopped charging
+146,2025-10-01,usb-c cable,4,True,super comfy. audio keeps cutting out
+147,2025-12-29,phone case,2,True,stopped charging. stopped charging
+148,2025-05-16,webcam,5,True,super comfy
+149,2025-09-10,usb-c cable,2,False,returned it
+150,2025-05-02,smart lamp,3,False,it's fine
+151,2025-09-23,smart lamp,1,True,stopped charging
+152,2025-02-02,smart lamp,3,True,does the job
+153,2025-08-27,laptop stand,4,False,worth every penny
+154,2025-03-05,wireless earbuds,4,True,super comfy. works great
+155,2025-09-25,usb-c cable,3,True,mid tbh
+156,2025-01-08,phone case,3,True,it's fine
+157,2025-06-18,phone case,5,True,super comfy. it's fine
+158,2025-09-29,webcam,3,True,mid tbh
+159,2025-10-27,webcam,4,False,works great
+160,2025-06-26,wireless earbuds,5,False,love it. exactly as described
+161,2025-02-03,phone case,3,False,it's fine
+162,2025-02-24,smart lamp,2,False,audio keeps cutting out. it's fine
+163,2025-03-09,webcam,5,False,exactly as described. worth every penny
+164,2025-01-11,usb-c cable,4,False,super comfy
+165,2025-05-28,usb-c cable,5,True,fast shipping and solid build
+166,2025-12-27,  LAPTOP STAND ,3,True,it's fine
+167,2025-05-28,wireless earbuds,3,False,mid tbh. broke after a week
+168,2025-04-05,laptop stand,4,True,love it
+169,2025-12-25,smart lamp,4,True,super comfy
+170,2025-12-23,wireless earbuds,5,True,worth every penny
+171,2025-11-27,  WIRELESS EARBUDS ,3,True,it's fine
+172,2025-08-24,smart lamp,5,True,fast shipping and solid build. stopped charging
+173,2025-08-19,smart lamp,3,False,okay for the price
+174,2025-10-24,laptop stand,4,True,exactly as described
+175,2025-11-13,webcam,3,False,okay for the price
+176,2025-03-24,usb-c cable,4,True,fast shipping and solid build
+177,2025-03-19,webcam,4,True,exactly as described. it's fine
+178,2025-05-24,laptop stand,4,False,super comfy. worth every penny
+179,2025-11-20,laptop stand,,True,works great
+180,2025-08-09,webcam,2,True,not as pictured. stopped charging
+181,2025-11-25,phone case,3,True,does the job
+182,2025-05-05,webcam,2,True,broke after a week
+183,2025-07-29,usb-c cable,4,True,love it
+184,2025-07-19,webcam,2,False,flimsy
+185,2025-02-21,usb-c cable,3,False,does the job
+186,2025-09-25,laptop stand,4,True,fast shipping and solid build. audio keeps cutting out
+187,2025-11-11,webcam,4,True,love it
+188,2025-08-04,laptop stand,5,True,love it. does the job
+189,2025-07-20,wireless earbuds,4,True,fast shipping and solid build
+190,2025-03-16,wireless earbuds,5,True,exactly as described. stopped charging
+191,2025-08-29,laptop stand,3,True,does the job
+192,2025-12-14,laptop stand,,True,exactly as described. does the job
+193,2025-08-08,usb-c cable,2,True,flimsy
+194,2025-01-30,phone case,5,True,super comfy
+195,2025-04-18,phone case,3,True,it's fine
+196,2025-04-06,wireless earbuds,4,False,fast shipping and solid build. stopped charging
+197,2025-02-16,laptop stand,5,True,exactly as described
+198,2025-04-20,usb-c cable,3,True,does the job
+199,2025-08-31,wireless earbuds,3,True,does the job
+200,2025-10-04,phone case,3,False,mid tbh. exactly as described
+201,2025-07-11,usb-c cable,2,True,audio keeps cutting out. okay for the price
+202,2025-11-28,  PHONE CASE ,4,True,exactly as described
+203,2025-03-15,  USB-C CABLE ,3,True,mid tbh
+204,2025-07-07,usb-c cable,3,True,it's fine
+205,2025-05-29,phone case,3,True,okay for the price
+206,2025-06-26,smart lamp,5,True,super comfy
+207,2025-11-22,usb-c cable,4,True,works great
+208,2025-01-26,smart lamp,5,False,worth every penny
+209,2025-11-17,laptop stand,3,True,mid tbh
+210,2025-11-17,wireless earbuds,3,False,does the job. okay for the price
+211,2025-06-08,wireless earbuds,4,True,exactly as described. fast shipping and solid build
+212,2025-08-09,laptop stand,5,True,love it
+213,2025-08-04,laptop stand,4,True,love it
+214,2025-10-31,wireless earbuds,4,False,exactly as described
+215,2025-11-17,  LAPTOP STAND ,,True,worth every penny. fast shipping and solid build
+216,2025-03-08,wireless earbuds,4,True,love it. worth every penny
+217,2025-12-22,laptop stand,4,False,love it
+218,2025-05-11,webcam,3,False,mid tbh
+219,2025-06-09,wireless earbuds,5,True,fast shipping and solid build. not as pictured
+220,2025-10-22,laptop stand,5,False,fast shipping and solid build. audio keeps cutting out
+221,2025-08-20,wireless earbuds,3,True,mid tbh
+222,2025-11-07,usb-c cable,,False,super comfy. returned it
+223,2025-12-17,usb-c cable,1,False,stopped charging
+224,2025-06-14,laptop stand,3,True,okay for the price
+225,2025-06-27,wireless earbuds,4,True,fast shipping and solid build. mid tbh
+226,2025-04-30,laptop stand,5,True,works great
+227,2025-08-24,webcam,4,True,love it
+228,2025-09-24,wireless earbuds,5,True,works great
+229,2025-12-25,laptop stand,4,True,works great. exactly as described
+230,2025-07-11,smart lamp,4,True,works great. mid tbh
+231,2025-02-18,  WIRELESS EARBUDS ,5,True,super comfy. love it
+232,2025-05-14,laptop stand,5,False,fast shipping and solid build
+233,2025-06-23,laptop stand,5,False,works great. works great
+234,2025-12-28,wireless earbuds,2,True,broke after a week
+235,2025-02-16,wireless earbuds,5,True,love it
+236,2025-08-18,webcam,2,False,returned it
+237,2025-01-31,webcam,3,True,okay for the price
+238,2025-12-30,wireless earbuds,4,True,super comfy
+239,2025-06-02,wireless earbuds,5,True,works great
+240,2025-07-19,laptop stand,5,False,super comfy
+241,2025-04-10,phone case,4,True,love it
+242,2025-03-13,wireless earbuds,2,True,returned it
+243,2025-06-15,laptop stand,5,True,worth every penny
+244,2025-04-03,phone case,2,False,flimsy. works great
+245,2025-06-21,phone case,3,False,does the job. not as pictured
+246,2025-11-20,laptop stand,5,False,worth every penny. works great
+247,2025-08-10,laptop stand,5,True,works great
+248,2025-01-30,wireless earbuds,4,False,worth every penny. exactly as described
+249,2025-08-15,  WEBCAM ,5,True,super comfy
+250,2025-07-29,phone case,4,False,super comfy
+251,2025-02-14,phone case,3,True,does the job. super comfy
+252,2025-10-26,phone case,,True,does the job. broke after a week
+253,2025-06-27,smart lamp,2,True,broke after a week
+254,2025-03-10,laptop stand,5,False,love it. mid tbh
+255,2025-01-03,usb-c cable,5,True,fast shipping and solid build
+256,2025-05-06,wireless earbuds,4,True,love it
+257,2025-09-11,webcam,,True,love it. worth every penny
+258,2025-04-25,phone case,3,True,it's fine. super comfy
+259,2025-04-10,smart lamp,4,True,love it
+260,2025-02-22,laptop stand,4,False,fast shipping and solid build. okay for the price
+261,2025-02-26,usb-c cable,4,False,fast shipping and solid build
+262,2025-03-17,smart lamp,5,True,works great
+263,2025-11-05,wireless earbuds,5,True,worth every penny
+264,2025-06-21,usb-c cable,3,True,okay for the price
+265,2025-03-17,usb-c cable,4,False,love it
+266,2025-07-06,laptop stand,2,True,audio keeps cutting out
+267,2025-07-23,phone case,3,True,does the job
+268,2025-11-14,wireless earbuds,4,True,love it
+269,2025-08-11,smart lamp,4,False,love it. love it
+270,2025-02-13,usb-c cable,3,False,does the job. flimsy
+271,2025-05-21,wireless earbuds,2,True,not as pictured
+272,2025-04-24,laptop stand,4,True,fast shipping and solid build
+273,2025-06-08,  LAPTOP STAND ,5,False,worth every penny
+274,2025-07-22,  SMART LAMP ,3,True,mid tbh
+275,2025-06-01,phone case,,True,okay for the price. broke after a week
+276,2025-02-01,smart lamp,5,True,super comfy
+277,2025-03-21,wireless earbuds,1,False,audio keeps cutting out
+278,2025-09-23,phone case,3,True,okay for the price
+279,2025-03-07,laptop stand,4,True,exactly as described
+280,2025-10-20,smart lamp,5,True,fast shipping and solid build. it's fine
+281,2025-05-28,smart lamp,3,True,mid tbh
+282,2025-01-04,smart lamp,3,True,mid tbh
+283,2025-07-13,laptop stand,4,True,works great
+284,2025-06-16,usb-c cable,4,True,fast shipping and solid build
+285,2025-10-03,wireless earbuds,5,True,worth every penny. not as pictured
+286,2025-08-26,webcam,4,True,exactly as described
+287,2025-09-14,wireless earbuds,4,True,love it
+288,2025-08-14,phone case,2,True,not as pictured
+289,2025-07-07,webcam,1,True,stopped charging
+290,2025-12-20,wireless earbuds,4,True,exactly as described
+291,2025-04-07,laptop stand,3,True,does the job
+292,2025-11-20,wireless earbuds,3,True,okay for the price
+293,2025-07-23,wireless earbuds,4,True,love it
+294,2025-10-11,phone case,5,True,works great
+295,2025-03-16,smart lamp,5,False,worth every penny
+296,2025-08-28,wireless earbuds,4,False,love it. mid tbh
+297,2025-07-01,wireless earbuds,4,True,works great
+298,2025-08-19,smart lamp,,False,it's fine
+299,2025-05-08,laptop stand,2,True,not as pictured. stopped charging
+300,2025-06-05,phone case,2,True,flimsy. okay for the price
+301,2025-07-31,wireless earbuds,4,True,exactly as described
+302,2025-07-14,phone case,5,True,love it. audio keeps cutting out
+303,2025-11-30,smart lamp,3,True,mid tbh
+304,2025-08-28,usb-c cable,4,False,fast shipping and solid build. broke after a week
+305,2025-02-17,webcam,5,True,works great
+306,2025-05-03,smart lamp,4,True,worth every penny
+307,2025-09-16,laptop stand,3,True,okay for the price
+308,2025-08-14,webcam,2,False,flimsy
+309,2025-02-16,smart lamp,3,True,it's fine
+310,2025-10-18,laptop stand,,True,love it
+311,2025-02-04,webcam,4,True,super comfy. worth every penny
+312,2025-02-15,usb-c cable,5,True,works great. not as pictured
+313,2025-11-18,usb-c cable,2,True,not as pictured
+314,2025-12-06,wireless earbuds,5,False,super comfy
+315,2025-11-18,webcam,3,True,mid tbh
+316,2025-01-21,smart lamp,3,True,does the job
+317,2025-11-23,usb-c cable,4,False,fast shipping and solid build
+318,2025-08-11,laptop stand,5,True,exactly as described
+319,2025-10-27,wireless earbuds,5,False,super comfy
+320,2025-04-18,wireless earbuds,2,True,broke after a week
+321,2025-04-24,laptop stand,4,True,exactly as described
+322,2025-12-21,laptop stand,3,True,mid tbh
+323,2025-09-20,webcam,3,True,does the job
+324,2025-10-14,phone case,4,True,love it
+325,2025-07-30,webcam,3,False,it's fine. audio keeps cutting out
+326,2025-09-05,webcam,4,True,exactly as described
+327,2025-10-28,laptop stand,5,True,exactly as described. fast shipping and solid build
+328,2025-03-28,smart lamp,5,True,worth every penny
+329,2025-04-16,  LAPTOP STAND ,5,True,super comfy. mid tbh
+330,2025-02-27,wireless earbuds,4,True,exactly as described
+331,2025-09-06,usb-c cable,3,True,it's fine
+332,2025-08-11,smart lamp,4,True,super comfy. mid tbh
+333,2025-12-01,usb-c cable,5,False,exactly as described
+334,2025-03-16,webcam,3,True,it's fine. it's fine
+335,2025-06-17,webcam,4,True,super comfy
+336,2025-05-10,phone case,5,True,super comfy. audio keeps cutting out
+337,2025-04-21,webcam,5,False,worth every penny
+338,2025-02-11,usb-c cable,1,False,returned it
+339,2025-09-03,webcam,4,False,love it
+340,2025-05-26,smart lamp,4,True,fast shipping and solid build
+341,2025-03-26,usb-c cable,,True,does the job
+342,2025-08-29,webcam,3,True,okay for the price
+343,2025-11-14,smart lamp,5,True,worth every penny
+344,2025-10-17,usb-c cable,2,True,returned it
+345,2025-01-15,webcam,5,True,fast shipping and solid build
+346,2025-10-12,webcam,5,True,love it. audio keeps cutting out
+347,2025-10-08,smart lamp,3,True,does the job. broke after a week
+348,2025-12-30,webcam,4,False,love it. flimsy
+349,2025-12-14,smart lamp,3,True,it's fine
+350,2025-02-28,smart lamp,2,True,returned it
+351,2025-04-09,laptop stand,5,False,works great
+352,2025-01-25,smart lamp,,True,it's fine
+353,2025-02-14,phone case,3,True,does the job
+354,2025-12-15,  WEBCAM ,4,False,super comfy. returned it
+355,2025-11-06,smart lamp,4,True,exactly as described
+356,2025-05-11,smart lamp,1,False,broke after a week. stopped charging
+357,2025-04-05,smart lamp,2,True,not as pictured. flimsy
+358,2025-10-29,webcam,4,True,worth every penny
+359,2025-09-07,usb-c cable,3,True,okay for the price
+360,2025-09-01,wireless earbuds,4,True,love it. it's fine
+361,2025-09-28,phone case,5,True,love it
+362,2025-08-28,wireless earbuds,3,True,does the job. audio keeps cutting out
+363,2025-08-24,usb-c cable,5,True,super comfy. stopped charging
+364,2025-02-02,webcam,3,True,does the job. flimsy
+365,2025-02-18,smart lamp,3,True,it's fine
+366,2025-05-25,webcam,3,True,it's fine
+367,2025-09-18,phone case,3,True,okay for the price
+368,2025-12-27,webcam,3,True,mid tbh
+369,2025-03-19,laptop stand,,True,stopped charging
+370,2025-10-19,laptop stand,4,True,worth every penny
+371,2025-10-26,phone case,3,True,okay for the price. broke after a week
+372,2025-12-20,usb-c cable,4,False,worth every penny
+373,2025-03-26,laptop stand,4,False,super comfy
+374,2025-11-05,wireless earbuds,5,False,worth every penny
+375,2025-03-11,  PHONE CASE ,3,True,it's fine. returned it
+376,2025-01-15,wireless earbuds,1,True,audio keeps cutting out
+377,2025-01-24,webcam,2,True,flimsy. does the job
+378,2025-01-07,  SMART LAMP ,4,True,worth every penny. okay for the price
+379,2025-03-22,usb-c cable,5,False,exactly as described
+380,2025-08-05,wireless earbuds,5,True,super comfy
+381,2025-12-31,phone case,3,True,okay for the price. flimsy
+382,2025-08-21,webcam,2,True,returned it
+383,2025-03-19,usb-c cable,3,True,mid tbh. audio keeps cutting out
+384,2025-03-04,wireless earbuds,4,True,love it
+385,2025-03-24,phone case,4,True,exactly as described. exactly as described
+386,2025-07-19,laptop stand,5,True,worth every penny. audio keeps cutting out
+387,2025-12-12,wireless earbuds,4,True,exactly as described
+388,2025-11-18,laptop stand,4,False,worth every penny
+389,2025-08-06,webcam,3,True,does the job
+390,2025-09-02,phone case,4,True,fast shipping and solid build
+391,2025-03-24,phone case,4,True,super comfy. stopped charging
+392,2025-04-18,phone case,3,False,it's fine
+393,2025-02-27,laptop stand,5,False,super comfy
+394,2025-06-30,usb-c cable,5,True,works great
+395,2025-01-17,wireless earbuds,3,True,mid tbh
+396,2025-10-22,wireless earbuds,5,False,love it. stopped charging
+397,2025-09-27,usb-c cable,4,True,worth every penny
+398,2025-09-14,phone case,4,True,exactly as described
+399,2025-05-20,wireless earbuds,,True,works great
+400,2025-07-28,wireless earbuds,5,True,works great
+401,2025-12-20,usb-c cable,3,True,okay for the price
+402,2025-10-04,usb-c cable,2,True,not as pictured
+403,2025-12-22,laptop stand,5,False,exactly as described. flimsy
+404,2025-01-26,phone case,2,True,audio keeps cutting out. works great
+405,2025-11-28,laptop stand,3,True,it's fine
+406,2025-07-13,laptop stand,4,True,works great
+407,2025-11-10,usb-c cable,2,True,flimsy. stopped charging
+408,2025-09-02,webcam,2,False,flimsy
+409,2025-05-03,smart lamp,3,True,does the job
+410,2025-11-30,phone case,4,True,exactly as described
+411,2025-07-06,laptop stand,5,True,super comfy
+412,2025-05-29,laptop stand,5,True,exactly as described. it's fine
+413,2025-07-07,laptop stand,4,True,fast shipping and solid build. fast shipping and solid build
+414,2025-05-10,  SMART LAMP ,3,True,okay for the price
+415,2025-05-11,wireless earbuds,3,False,okay for the price
+416,2025-04-14,webcam,3,True,mid tbh
+417,2025-12-31,usb-c cable,5,True,worth every penny
+418,2025-07-17,smart lamp,3,True,okay for the price
+419,2025-02-06,webcam,3,True,does the job
+420,2025-11-26,laptop stand,,True,worth every penny
+421,2025-08-31,laptop stand,5,True,worth every penny
+422,2025-04-13,phone case,3,True,it's fine
+423,2025-02-09,smart lamp,,True,mid tbh. stopped charging
+424,2025-12-15,phone case,5,True,fast shipping and solid build
+425,2025-01-26,smart lamp,3,True,does the job
+426,2025-09-24,smart lamp,3,True,it's fine. flimsy
+427,2025-06-07,usb-c cable,2,True,not as pictured
+428,2025-03-09,smart lamp,3,True,okay for the price
+429,2025-06-24,laptop stand,3,True,does the job
+430,2025-07-29,wireless earbuds,3,False,okay for the price. super comfy
+431,2025-07-27,phone case,4,True,exactly as described. okay for the price
+432,2025-11-24,wireless earbuds,3,True,does the job
+433,2025-03-26,smart lamp,4,True,exactly as described
+434,2025-03-23,usb-c cable,3,False,does the job
+435,2025-08-01,wireless earbuds,3,True,it's fine
+436,2025-01-30,laptop stand,5,False,exactly as described
+437,2025-12-28,laptop stand,4,True,fast shipping and solid build
+438,2025-03-19,usb-c cable,4,False,fast shipping and solid build
+439,2025-04-12,wireless earbuds,4,True,super comfy. super comfy
+440,2025-03-04,webcam,4,True,worth every penny. audio keeps cutting out
+441,2025-02-17,smart lamp,3,True,okay for the price. mid tbh
+442,2025-04-14,smart lamp,4,True,fast shipping and solid build
+443,2025-06-26,phone case,3,True,it's fine
+444,2025-09-04,phone case,3,False,okay for the price
+445,2025-03-24,usb-c cable,4,False,worth every penny. worth every penny
+446,2025-08-01,smart lamp,2,True,returned it. fast shipping and solid build
+447,2025-11-27,webcam,3,False,it's fine
+448,2025-03-01,wireless earbuds,3,True,it's fine
+449,2025-07-07,usb-c cable,3,True,it's fine
+450,2025-10-01,phone case,4,False,works great
+451,2025-02-14,wireless earbuds,2,True,returned it. stopped charging
+452,2025-09-23,wireless earbuds,4,False,worth every penny
+453,2025-02-07,webcam,3,False,it's fine
+454,2025-06-25,smart lamp,4,True,exactly as described. not as pictured
+455,2025-01-17,phone case,5,True,worth every penny
+456,2025-03-13,webcam,4,True,works great. audio keeps cutting out
+457,2025-02-05,webcam,5,False,worth every penny. returned it
+458,2025-07-30,webcam,3,True,it's fine
+459,2025-05-13,phone case,4,True,exactly as described
+460,2025-12-15,webcam,2,True,not as pictured
+461,2025-04-29,smart lamp,3,True,it's fine. flimsy
+462,2025-12-17,laptop stand,5,True,fast shipping and solid build
+463,2025-07-27,laptop stand,5,True,super comfy
+464,2025-08-07,usb-c cable,,True,audio keeps cutting out
+465,2025-11-06,wireless earbuds,5,True,worth every penny
+466,2025-08-27,wireless earbuds,3,False,okay for the price
+467,2025-05-04,usb-c cable,4,False,worth every penny
+468,2025-07-05,phone case,5,True,worth every penny. fast shipping and solid build
+469,2025-11-07,laptop stand,4,False,fast shipping and solid build
+470,2025-02-23,smart lamp,5,True,love it. exactly as described
+471,2025-12-08,usb-c cable,3,True,mid tbh. flimsy
+472,2025-12-05,usb-c cable,2,True,flimsy
+473,2025-01-10,webcam,5,True,worth every penny
+474,2025-09-20,smart lamp,4,True,worth every penny
+475,2025-05-19,wireless earbuds,5,True,love it
+476,2025-11-18,wireless earbuds,4,True,worth every penny. flimsy
+477,2025-12-13,laptop stand,3,True,it's fine
+478,2025-10-22,usb-c cable,3,True,okay for the price
+479,2025-12-15,phone case,4,True,love it. exactly as described
+480,2025-04-06,laptop stand,5,True,super comfy
+481,2025-07-05,smart lamp,3,True,it's fine
+482,2025-09-14,usb-c cable,4,True,love it. okay for the price
+483,2025-10-14,usb-c cable,4,False,fast shipping and solid build
+484,2025-07-22,laptop stand,5,True,super comfy
+485,2025-07-04,usb-c cable,3,False,okay for the price
+486,2025-12-14,smart lamp,4,True,love it
+487,2025-12-21,usb-c cable,4,True,exactly as described
+488,2025-09-13,webcam,4,False,super comfy
+489,2025-05-28,phone case,2,False,audio keeps cutting out
+490,2025-10-21,laptop stand,4,True,love it
+491,2025-03-09,smart lamp,4,True,exactly as described
+492,2025-01-18,smart lamp,2,True,broke after a week
+493,2025-05-21,usb-c cable,4,True,exactly as described
+494,2025-04-25,smart lamp,5,True,super comfy
+495,2025-04-22,  WIRELESS EARBUDS ,3,False,it's fine. returned it
+496,2025-10-30,usb-c cable,5,False,fast shipping and solid build. okay for the price
+497,2025-06-19,laptop stand,5,True,exactly as described
+498,2025-10-23,phone case,4,True,super comfy
+499,2025-02-15,wireless earbuds,4,True,super comfy. flimsy
+500,2025-07-10,smart lamp,3,True,mid tbh. works great
+501,2025-12-16,wireless earbuds,3,False,mid tbh
+502,2025-05-25,smart lamp,3,True,does the job. exactly as described
+503,2025-04-14,wireless earbuds,3,True,does the job
+504,2025-11-10,webcam,4,False,love it
+505,2025-05-16,wireless earbuds,5,True,exactly as described
+506,2025-01-23,usb-c cable,2,True,flimsy
+507,2025-03-20,wireless earbuds,5,True,love it
+508,2025-09-01,wireless earbuds,3,True,okay for the price
+509,2025-12-03,  SMART LAMP ,3,True,does the job
+510,2025-07-16,smart lamp,3,True,mid tbh
+511,2025-01-15,  PHONE CASE ,4,True,fast shipping and solid build
+512,2025-06-15,laptop stand,4,True,love it. super comfy
+513,2025-07-15,webcam,4,True,works great
+514,2025-10-27,phone case,4,True,worth every penny
+515,2025-11-29,wireless earbuds,3,True,mid tbh. stopped charging
+516,2025-02-02,wireless earbuds,3,True,mid tbh
+517,2025-11-28,  WIRELESS EARBUDS ,3,True,does the job
+518,2025-07-25,wireless earbuds,5,False,love it
+519,2025-05-15,  WEBCAM ,5,True,fast shipping and solid build
+520,2025-09-28,wireless earbuds,4,False,exactly as described. fast shipping and solid build
+521,2025-02-13,laptop stand,4,True,love it
+522,2025-12-05,smart lamp,4,True,love it
+523,2025-08-23,wireless earbuds,3,True,does the job
+524,2025-11-10,webcam,3,True,mid tbh
+525,2025-06-04,wireless earbuds,5,True,love it. flimsy
+526,2025-01-04,smart lamp,4,True,super comfy
+527,2025-10-22,smart lamp,4,True,worth every penny
+528,2025-01-16,wireless earbuds,5,True,love it
+529,2025-05-10,wireless earbuds,5,False,worth every penny. fast shipping and solid build
+530,2025-12-01,laptop stand,5,True,love it. exactly as described
+531,2025-06-24,usb-c cable,3,True,mid tbh
+532,2025-05-03,usb-c cable,4,True,love it
+533,2025-07-07,wireless earbuds,5,True,worth every penny
+534,2025-07-28,phone case,4,True,fast shipping and solid build. stopped charging
+535,2025-01-07,webcam,4,False,super comfy
+536,2025-12-18,phone case,4,True,fast shipping and solid build
+537,2025-11-25,laptop stand,4,True,love it. broke after a week
+538,2025-11-03,smart lamp,5,False,works great
+539,2025-09-10,webcam,4,True,super comfy. worth every penny
+540,2025-05-11,laptop stand,4,True,works great
+541,2025-04-16,  LAPTOP STAND ,5,False,worth every penny
+542,2025-05-23,phone case,3,False,okay for the price
+543,2025-05-15,wireless earbuds,5,False,fast shipping and solid build
+544,2025-10-19,wireless earbuds,5,True,worth every penny. super comfy
+545,2025-04-01,usb-c cable,4,True,super comfy
+546,2025-02-27,usb-c cable,3,False,does the job
+547,2025-07-16,laptop stand,5,True,exactly as described. stopped charging
+548,2025-07-09,usb-c cable,,True,it's fine. it's fine
+549,2025-09-06,wireless earbuds,5,False,worth every penny. worth every penny
+550,2025-05-17,laptop stand,5,True,love it. super comfy
+551,2025-10-16,smart lamp,5,True,worth every penny
+552,2025-09-26,laptop stand,5,True,love it. does the job
+553,2025-08-24,usb-c cable,3,True,okay for the price
+554,2025-12-06,webcam,4,True,super comfy. flimsy
+555,2025-09-21,laptop stand,4,True,love it
+556,2025-09-13,wireless earbuds,4,True,fast shipping and solid build
+557,2025-12-03,laptop stand,5,False,exactly as described. audio keeps cutting out
+558,2025-02-11,smart lamp,1,True,not as pictured
+559,2025-02-03,phone case,4,False,super comfy
+560,2025-09-19,laptop stand,4,True,works great. audio keeps cutting out
+561,2025-05-19,phone case,3,True,mid tbh. okay for the price
+562,2025-12-09,laptop stand,4,True,works great
+563,2025-11-07,phone case,4,True,fast shipping and solid build
+564,2025-05-21,phone case,4,False,super comfy. worth every penny
+565,2025-03-27,smart lamp,5,True,love it. does the job
+566,2025-03-19,usb-c cable,4,True,fast shipping and solid build
+567,2025-05-29,laptop stand,5,False,love it
+568,2025-06-03,phone case,4,True,worth every penny. it's fine
+569,2025-10-13,wireless earbuds,3,True,okay for the price
+570,2025-11-26,smart lamp,4,True,worth every penny. flimsy
+571,2025-08-30,webcam,4,True,love it
+572,2025-12-30,laptop stand,3,True,mid tbh
+573,2025-10-05,usb-c cable,3,True,mid tbh. broke after a week
+574,2025-07-04,phone case,3,True,okay for the price
+575,2025-07-27,phone case,2,True,broke after a week. fast shipping and solid build
+576,2025-07-02,laptop stand,3,True,okay for the price
+577,2025-03-01,laptop stand,4,True,works great
+578,2025-12-27,webcam,2,True,stopped charging
+579,2025-12-07,usb-c cable,3,False,it's fine
+580,2025-10-15,wireless earbuds,4,False,fast shipping and solid build
+581,2025-12-31,phone case,4,False,works great. flimsy
+582,2025-03-18,wireless earbuds,5,True,love it
+583,2025-02-12,usb-c cable,2,False,flimsy
+584,2025-03-09,wireless earbuds,5,True,exactly as described
+585,2025-03-20,laptop stand,5,True,fast shipping and solid build
+586,2025-02-06,wireless earbuds,5,True,works great
+587,2025-04-29,phone case,4,True,worth every penny
+588,2025-02-25,laptop stand,3,True,does the job. broke after a week
+589,2025-04-24,smart lamp,3,True,it's fine. love it
+590,2025-04-15,laptop stand,5,True,fast shipping and solid build. exactly as described
+591,2025-12-15,phone case,4,True,super comfy
+592,2025-01-29,usb-c cable,4,True,fast shipping and solid build
+593,2025-04-12,usb-c cable,3,True,does the job
+594,2025-02-08,usb-c cable,3,True,mid tbh
+595,2025-09-02,laptop stand,5,True,fast shipping and solid build. returned it
+596,2025-06-11,smart lamp,5,True,worth every penny
+597,2025-12-17,webcam,4,False,fast shipping and solid build. okay for the price
+598,2025-02-13,webcam,3,True,okay for the price
+599,2025-12-25,webcam,4,True,exactly as described. worth every penny
+600,2025-08-07,laptop stand,5,True,works great. it's fine
